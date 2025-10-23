@@ -1,0 +1,23 @@
+From: "Amazon Orders" <no-reply@amazon.in>
+To: user@example.com
+Subject: Your Amazon.in order has been shipped!
+Date: Wed, 8 Oct 2025 10:45:00 +0530
+Message-ID: <order123@amazon.in>
+Return-Path: <no-reply@amazon.in>
+Received: from mail.amazon.in ([52.95.122.34]) by mail.example.com with ESMTP;
+DKIM-Signature: v=1; a=rsa-sha256; d=amazon.in; s=amazon2025;
+    h=from:to:subject:date:message-id; bh=abcd1234==; b=xyz5678==;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello Rahul,
+
+Your Amazon order #123-4567890-1234567 has been shipped and will be delivered by Friday.
+
+You can track your package here:
+https://www.amazon.in/your-orders
+
+Thank you for shopping with Amazon!
+
+Best regards,
+Amazon.in
